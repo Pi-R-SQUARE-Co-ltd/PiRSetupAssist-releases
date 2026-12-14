@@ -62,7 +62,25 @@ Three steps, and the app walks you through each one. The scene on the left follo
 |---|---|
 | <img src="media/install-dark.jpg" alt="Installing in dark mode"> | <img src="media/ready-dark.jpg" alt="Ready screen in dark mode"> |
 
-Screens shown are from the Mac version. The Windows version has the same steps and looks the same.
+### On Windows
+
+Same steps and same look on Windows. The device check also looks at Windows Update.
+
+| | |
+|---|---|
+| <img src="media/win-intro.jpg" alt="Windows: Welcome" width="480"> | <img src="media/win-courses.jpg" alt="Windows: Choose your course" width="480"> |
+| Welcome | Choose your course |
+| <img src="media/win-device.jpg" alt="Windows: Spec Scan (adds Windows Update and winget)" width="480"> | <img src="media/win-tools.jpg" alt="Windows: Tools on this computer" width="480"> |
+| Spec Scan (adds Windows Update and winget) | Tools on this computer |
+| <img src="media/win-install.jpg" alt="Windows: Instant Setup" width="480"> | <img src="media/win-smartfix.jpg" alt="Windows: Smart Fix (here turning on Virtual Machine Platform for Claude Cowork)" width="480"> |
+| Instant Setup | Smart Fix (here turning on Virtual Machine Platform for Claude Cowork) |
+| <img src="media/win-github.jpg" alt="Windows: Connect GitHub" width="480"> | <img src="media/win-ready.jpg" alt="Windows: Ready for class" width="480"> |
+| Connect GitHub | Ready for class |
+| <img src="media/win-install-dark.jpg" alt="Windows: Dark mode" width="480"> | <img src="media/win-ready-dark.jpg" alt="Windows: Dark mode" width="480"> |
+| Dark mode | Dark mode |
+| <img src="media/win-help.jpg" alt="Windows: Ask Clawd" width="480"> |  |
+| Ask Clawd |  |
+
 
 ## Which course, and what your computer needs
 

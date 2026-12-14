@@ -1,8 +1,20 @@
-# Pi R Setup Assist — Downloads
+# Pi R Setup Assist
 
-Official installers for **Pi R Setup Assist**, the setup helper for Pi R Academy courses.
-The app checks whether your computer meets the course requirements, installs the tools the
-course needs, and can update itself from inside the app.
+**Get your computer ready for a Pi R Academy course in one go.**
+Pick your course, and the app checks your computer, installs every tool the course needs,
+fixes common install problems on its own, and tells you when you're ready for class.
+
+<p align="center">
+  <img src="media/intro.gif" alt="Pi R Setup Assist opening screen" width="640">
+</p>
+
+<p align="center">
+  <a href="../../releases/latest/download/PiRSetupAssist-macOS.zip"><b>Download for macOS</b></a>
+  &nbsp;·&nbsp;
+  <a href="../../releases/latest/download/PiRSetupAssist-Windows.exe"><b>Download for Windows</b></a>
+  &nbsp;·&nbsp;
+  <a href="media/tour.mp4">Watch the 30-second tour</a>
+</p>
 
 ## Download
 
@@ -25,6 +37,33 @@ where each version shows its own download count.
 
 These counts come from GitHub and are refreshed automatically.
 
+## How it works
+
+Three steps, and the app walks you through each one. The scene on the left follows along as you go.
+
+<p align="center">
+  <img src="media/walkthrough.gif" alt="Walking through the device check, tools, install, GitHub and ready screens" width="640">
+</p>
+
+| | |
+|---|---|
+| <img src="media/courses.jpg" alt="Choose your course"> | <img src="media/device.jpg" alt="Device check"> |
+| **Choose your course.** Each course needs different tools and a different computer, so the app checks for the one you pick | **Spec Scan.** Checks macOS or Windows version, memory, free space, chip, admin rights and your internet connection against the course requirements |
+| <img src="media/tools.jpg" alt="Tools on this computer"> | <img src="media/install.jpg" alt="Installing"> |
+| **See what's missing.** Shows which tools are already there and installs only what isn't | **Instant Setup.** One button installs and updates everything. You can pause or cancel at any time |
+| <img src="media/smartfix.jpg" alt="Smart Fix"> | <img src="media/github.jpg" alt="Connect GitHub"> |
+| **Smart Fix.** When a step fails, the app tries known fixes one by one and carries on once one works. If none do, it sends the team a short report with a problem code | **Connect GitHub.** One button copies your code and opens GitHub, then the app finishes the connection for you (Claude Code course) |
+| <img src="media/ready.jpg" alt="Ready for class"> | <img src="media/help.jpg" alt="Ask Clawd"> |
+| **Ready for class.** Every tool with its version, and a reminder of anything left to do | **Ask Clawd.** Tap **?** for answers about your own computer, such as which courses it can take or why a check failed |
+
+**Light and dark mode.** The app follows your system, or you can choose in About.
+
+| | |
+|---|---|
+| <img src="media/install-dark.jpg" alt="Installing in dark mode"> | <img src="media/ready-dark.jpg" alt="Ready screen in dark mode"> |
+
+Screens shown are from the Mac version. The Windows version has the same steps and looks the same.
+
 ## Which course, and what your computer needs
 
 The app supports three courses and checks the right requirements for whichever one you pick.
@@ -32,9 +71,9 @@ The courses do not ask for the same things, so a computer can be fine for one an
 
 | Course | What it needs |
 |---|---|
-| **Claude Code** — Vibe Coding for Business | 8 GB RAM, 10 GB free. Windows 10 version 1809 or later, or macOS 14 or later |
-| **Claude Cowork** — Agentic AI for Smart Working | 8 GB RAM (16 GB recommended), 20 GB free (25 GB recommended). **Windows 10 version 2004 or later** — higher than the other course — or macOS 14 or later. On Windows the app switches on one system feature for you and asks you to restart once |
-| **Advanced Claude Cowork** — Mastering Skill & Agent System | Same as Claude Cowork, but more free space: 25 GB (30 GB recommended). Also installs Git, Node.js and Obsidian |
+| **Claude Code** · Vibe Coding for Business | 8 GB RAM, 10 GB free. Windows 10 version 1809 or later, or macOS 14 or later |
+| **Claude Cowork** · Agentic AI for Smart Working | 8 GB RAM (16 GB recommended), 20 GB free (25 GB recommended). **Windows 10 version 2004 or later**, higher than the other course, or macOS 14 or later. On Windows the app switches on one system feature for you and asks you to restart once |
+| **Advanced Claude Cowork** · Mastering Skill & Agent System | Same as Claude Cowork, but more free space: 25 GB (30 GB recommended). Also installs Git, Node.js and Obsidian |
 
 All courses need a Claude plan of Pro or above. The app cannot check that for you.
 
@@ -58,6 +97,9 @@ Choose **More info**, then **Run anyway**.
 If you use the `.zip` instead, extract **all** of it first, then run `Pi R Setup Assist` from the
 extracted folder. Running it directly from inside the zip will fail.
 
+**Updates are automatic.** Once installed, the app updates itself when you close it.
+If a new version won't start, it goes back to the previous one. There's no need to download again.
+
 ## Ratings and anonymous data
 
 The last screen asks you to rate the setup from one to five stars.
@@ -71,8 +113,8 @@ You can switch this off at any time under **About** (the Pi R badge) with the
 
 This repository holds installers only. It contains no application source code.
 The "Source code (zip / tar.gz)" links that GitHub attaches to every release therefore
-contain nothing but this README file. GitHub adds those links automatically to every tag and
-they cannot be turned off. The application source lives in a private company repository and is
-not available for download.
+contain nothing but this README file and the pictures it uses. GitHub adds those links
+automatically to every tag and they cannot be turned off. The application source lives in a
+private company repository and is not available for download.
 
 © PI R SQUARE CO., LTD.

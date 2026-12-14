@@ -53,8 +53,8 @@ Three steps, and the app walks you through each one. The scene on the left follo
 | **See what's missing.** Shows which tools are already there and installs only what isn't | **Instant Setup.** One button installs and updates everything. You can pause or cancel at any time |
 | <img src="media/smartfix.jpg" alt="Smart Fix"> | <img src="media/github.jpg" alt="Connect GitHub"> |
 | **Smart Fix.** When a step fails, the app tries known fixes one by one and carries on once one works. If none do, it sends the team a short report with a problem code | **Connect GitHub.** One button copies your code and opens GitHub, then the app finishes the connection for you (Claude Code course) |
-| <img src="media/ready.jpg" alt="Ready for class"> | <img src="media/help.jpg" alt="Ask Clawd"> |
-| **Ready for class.** Every tool with its version, and a reminder of anything left to do | **Ask Clawd.** Tap **?** for answers about your own computer, such as which courses it can take or why a check failed |
+| <img src="media/ready.jpg" alt="Ready for class"> | <img src="media/help.jpg" alt="Ask Helper"> |
+| **Ready for class.** Every tool with its version, and a reminder of anything left to do | **Ask Helper.** Tap **?** for answers about your own computer, such as which courses it can take or why a check failed |
 
 **Light and dark mode.** The app follows your system, or you can choose in About.
 
@@ -78,8 +78,8 @@ Same steps and same look on Windows. The device check also looks at Windows Upda
 | Connect GitHub | Ready for class |
 | <img src="media/win-install-dark.jpg" alt="Windows: Dark mode" width="480"> | <img src="media/win-ready-dark.jpg" alt="Windows: Dark mode" width="480"> |
 | Dark mode | Dark mode |
-| <img src="media/win-help.jpg" alt="Windows: Ask Clawd" width="480"> |  |
-| Ask Clawd |  |
+| <img src="media/win-help.jpg" alt="Windows: Ask Helper" width="480"> |  |
+| Ask Helper |  |
 
 
 ## Which course, and what your computer needs
